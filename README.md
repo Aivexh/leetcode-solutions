@@ -388,6 +388,7 @@
 |  |
 | ------- |
 | [1254-number-of-closed-islands](https://github.com/Aivexh/leetcode-solutions/tree/master/1254-number-of-closed-islands) |
+| [2076-process-restricted-friend-requests](https://github.com/Aivexh/leetcode-solutions/tree/master/2076-process-restricted-friend-requests) |
 ## Design
 |  |
 | ------- |
@@ -408,4 +409,8 @@
 |  |
 | ------- |
 | [3934-smallest-unique-subarray](https://github.com/Aivexh/leetcode-solutions/tree/master/3934-smallest-unique-subarray) |
+## Graph Theory
+|  |
+| ------- |
+| [2076-process-restricted-friend-requests](https://github.com/Aivexh/leetcode-solutions/tree/master/2076-process-restricted-friend-requests) |
 <!---LeetCode Topics End-->
